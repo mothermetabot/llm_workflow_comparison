@@ -1,0 +1,14 @@
+[project]
+name = "llm_workflow_comparion"
+version = "0.1.0"
+description = "Reproducible benchmarks comparing local LLMs (Llama 3, Gemma) vs OpenAI across real workflows: RAG with LlamaIndex, automation triggers with HITL gates, and MCP tool use (read/write + failure injection). Includes scorecards, plots, prompts, and a runnable eval harness."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "asyncio>=4.0.0",
+    "chromadb>=1.5.1",
+    "llama-index>=0.14.15",
+    "llama-index-embeddings-ollama>=0.8.6",
+    "llama-index-vector-stores-chroma>=0.5.5",
+    "ollama>=0.6.1",
+]
